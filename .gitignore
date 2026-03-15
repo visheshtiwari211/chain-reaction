@@ -1,0 +1,25 @@
+# Go
+server/chain_reaction_server
+*.exe
+
+# Flutter
+client/.dart_tool/
+client/.packages
+client/build/
+client/.flutter-plugins
+client/.flutter-plugins-dependencies
+client/ios/Pods/
+client/ios/.symlinks/
+client/macos/Pods/
+client/macos/.symlinks/
+*.iml
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
